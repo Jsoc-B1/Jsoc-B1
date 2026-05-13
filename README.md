@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hey, I’m Jerry 👋
 
-<!--
-**Jsoc-B1/Jsoc-B1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build and explore systems at the intersection of AI, blockchain, fintech, and Web3 infrastructure.
 
-Here are some ideas to get you started:
+Currently building GalaxyFi — a multi-chain fintech platform focused on wallet infrastructure, crypto operations, and digital finance systems across BTC, ETH, SOL, and TRX ecosystems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I’m Working On
+
+* Blockchain infrastructure
+* Wallet architecture
+* Smart contracts
+* Backend systems with Node.js
+* API integrations
+* AI evaluation workflows
+* Fintech product systems
+
+## Tech Stack
+
+Node.js • JavaScript • Solidity • MongoDB • REST APIs • Web3
+
+## Interests
+
+AI • Blockchain • Fintech • Emerging Technologies • Startup Building
+
+## Current Goal
+
+Building scalable systems, improving technical depth, and contributing to innovative AI and Web3 products.
+
+📍 Lagos, Nigeria
+📧 [njerryfaith@gmail.com](mailto:njerryfaith@gmail.com)
