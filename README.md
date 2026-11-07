@@ -16,7 +16,7 @@ Currently building GalaxyFi — a multi-chain fintech platform focused on wallet
 
 ## Tech Stack
 
-Node.js • JavaScript • Solidity • MongoDB • REST APIs • Web3
+Node.js • JavaScript • TypeScript • Solidity • MongoDB • REST APIs • Web3
 
 ## Interests
 
